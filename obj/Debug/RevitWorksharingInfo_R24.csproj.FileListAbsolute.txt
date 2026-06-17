@@ -1,0 +1,15 @@
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.csproj.AssemblyReference.cache
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\UI\WorksharingWindow.baml
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\UI\WorksharingWindow.g.cs
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24_MarkupCompile.cache
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.g.resources
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.GeneratedMSBuildEditorConfig.editorconfig
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.AssemblyInfoInputs.cache
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.AssemblyInfo.cs
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.csproj.CoreCompileInputs.cache
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\Release\1.00\RevitWorksharingInfo_R24.dll
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\Release\1.00\RevitWorksharingInfo_R24.pdb
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.dll
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\obj\Debug\RevitWorksharingInfo_R24.pdb
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\Release\1.01\RevitWorksharingInfo_R24.dll
+D:\itti\mtc\Handover\RevitWorksharingInfo_R24\Release\1.01\RevitWorksharingInfo_R24.pdb
