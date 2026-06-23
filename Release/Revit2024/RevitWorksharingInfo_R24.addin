@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>RevitWorksharingInfo_R24</Name>
+    <Assembly>RevitWorksharingInfo_R24\RevitWorksharingInfo_R24.dll</Assembly>
+    <AddInId>8d17b5f1-3315-4a6c-9411-eb6ec7cf354e</AddInId>
+    <FullClassName>RevitWorksharingInfo_R24.App</FullClassName>
+    <VendorId>MTC</VendorId>
+    <VendorDescription>Metric Consulting Engineers and Architects Co.,Ltd</VendorDescription>
+  </AddIn>
+</RevitAddIns>

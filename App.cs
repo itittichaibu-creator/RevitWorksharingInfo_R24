@@ -8,7 +8,7 @@ namespace RevitWorksharingInfo_R24
     {
         public Result OnStartup(UIControlledApplication application)
         {
-            string tabName = "BIMTools";
+            string tabName = "MTC Tools";
             string panelName = "Worksharing";
 
             // Create a custom ribbon tab
